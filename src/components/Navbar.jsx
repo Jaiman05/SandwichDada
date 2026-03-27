@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './Navbar.css'
+import logo from '../assets/Sandwich Dada Logo.png'
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -16,7 +17,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
         <div className="navbar-logo">
-          <span className="logo-icon">🥪</span>
+          <img src={logo} alt="Sandwich Dada" className="logo-icon" />
           <span className="logo-text">Sandwich Dada</span>
         </div>
         

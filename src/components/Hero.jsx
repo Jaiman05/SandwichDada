@@ -1,4 +1,5 @@
 import './Hero.css'
+import logo from '../assets/Sandwich Dada Logo.png'
 
 function Hero() {
   const scrollToSection = (id) => {
@@ -29,7 +30,7 @@ function Hero() {
         </div>
         <div className="hero-image">
           <div className="hero-logo-container">
-            <div className="hero-logo">🥪</div>
+            <img src={logo} alt="Sandwich Dada Logo" className="hero-logo-img" />
             <div className="hero-logo-text">SANDWICH DADA</div>
             <div className="hero-logo-subtitle">THE SANDWICH SPOT</div>
           </div>
