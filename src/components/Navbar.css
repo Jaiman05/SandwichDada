@@ -29,7 +29,9 @@
 }
 
 .logo-icon {
-  font-size: 2rem;
+  height: 40px;
+  width: auto;
+  object-fit: contain;
 }
 
 .navbar-menu {
@@ -117,7 +119,7 @@
   }
 
   .logo-icon {
-    font-size: 1.8rem;
+    height: 35px;
   }
 
   .navbar-menu {
@@ -162,6 +164,6 @@
   }
 
   .logo-icon {
-    font-size: 2rem;
+    height: 35px;
   }
 }
