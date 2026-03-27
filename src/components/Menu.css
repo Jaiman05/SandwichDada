@@ -1,0 +1,221 @@
+.menu {
+  background: #000;
+  color: #fff;
+  padding: 4rem 2rem;
+}
+
+.menu-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.menu-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 2rem;
+  padding-top: 2.5rem;
+  position: relative;
+  transition: all 0.3s;
+  overflow: hidden;
+}
+
+.menu-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6b35, #22c55e);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.menu-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-5px);
+  border-color: rgba(255, 107, 53, 0.5);
+}
+
+.menu-card:hover::before {
+  opacity: 1;
+}
+
+.popular-badge {
+  position: absolute;
+  top: 5px;
+  right: 1rem;
+  background: linear-gradient(135deg, #ff6b35, #ff8555);
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(255, 107, 53, 0.4);
+}
+
+.menu-emoji {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.menu-card:hover .menu-emoji {
+  animation: none;
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+.menu-item-name {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-align: center;
+}
+
+.menu-item-description {
+  color: #9ca3af;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.menu-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.price-tag {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.menu-item-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #22c55e;
+  line-height: 1;
+}
+
+.price-label {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.veg-badge {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: 1px solid #22c55e;
+  font-weight: 500;
+}
+
+.menu-footer {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    padding: 4rem 1.5rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .menu-card {
+    padding: 1.5rem;
+    padding-top: 2rem;
+  }
+
+  .menu-emoji {
+    font-size: 3rem;
+  }
+
+  .popular-badge {
+    top: 5px;
+    right: 1rem;
+    font-size: 0.8rem;
+    padding: 0.35rem 0.9rem;
+  }
+
+  .menu-footer {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu {
+    padding: 3rem 1rem;
+  }
+
+  .menu-card {
+    padding: 1.5rem;
+    padding-top: 2rem;
+  }
+
+  .menu-emoji {
+    font-size: 2.5rem;
+  }
+
+  .popular-badge {
+    top: 5px;
+    right: 0.8rem;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.8rem;
+  }
+
+  .menu-item-name {
+    font-size: 1.3rem;
+  }
+
+  .menu-item-description {
+    font-size: 0.95rem;
+  }
+
+  .menu-item-price {
+    font-size: 1.5rem;
+  }
+
+  .veg-badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .menu-footer {
+    font-size: 0.95rem;
+  }
+}
