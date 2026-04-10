@@ -92,12 +92,12 @@ function Contact() {
               </div>
             </div>
             
-            <a href="tel:+919313188217" className="info-card-link">
+            <a href="tel:+91721112990" className="info-card-link">
               <div className="info-card clickable">
                 <div className="info-icon">📞</div>
                 <div className="info-text">
                   <h3>Call Us</h3>
-                  <p>+91-9313188217</p>
+                  <p>+91-721112990</p>
                   <p className="click-hint">Click to call</p>
                 </div>
               </div>

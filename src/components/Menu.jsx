@@ -3,22 +3,22 @@ import './Menu.css'
 function Menu() {
   const menuItems = [
     {
+      name: 'Sandwich Dada Special',
+      description: 'A unique blend of flavors crafted specially by Sandwich Dada',
+      emoji: '🌟',
+      isPopular: true
+    },
+    {
       name: 'Spinach Corn Sandwich',
       description: 'Loaded with fresh veggies, cheese, and our signature green chutney',
       emoji: '🥗',
       isPopular: true
     },
     {
-      name: 'Peri Peri Paneer Sandwich',
-      description: 'Fiery peri peri sauce with mixed veggies and cheese',
-      emoji: '🌶️',
+      name: 'Mayo Puff Pizza',
+      description: 'A delightful fusion of creamy mayo, puff, and cheesy pizza flavors',
+      emoji: '🍕',
       isPopular: true
-    },
-    {
-      name: 'Masala Mayo Sandwich',
-      description: 'A perfect blend of creamy mayo and Indian spices with crunchy veggies.',
-      emoji: '🥪',
-      isPopular: false
     },
     {
       name: 'Mexican Fiesta',

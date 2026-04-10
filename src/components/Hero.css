@@ -17,17 +17,6 @@
   align-items: center;
 }
 
-.hero-badge {
-  display: inline-block;
-  background: rgba(34, 197, 94, 0.2);
-  color: #22c55e;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-size: 0.9rem;
-  margin-bottom: 1.5rem;
-  border: 1px solid #22c55e;
-}
-
 .hero-title {
   font-size: 3.5rem;
   font-weight: bold;
@@ -35,13 +24,8 @@
   margin-bottom: 1.5rem;
 }
 
-.text-orange {
-  color: #ff6b35;
-}
-
-.text-green {
-  color: #22c55e;
-}
+.text-orange { color: #ff6b35; }
+.text-green { color: #22c55e; }
 
 .hero-description {
   font-size: 1.1rem;
@@ -92,24 +76,26 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  width: 100%;
 }
 
 .hero-logo-container {
   border: 2px solid rgba(255, 255, 255, 0.1);
   border-radius: 20px;
-  padding: 10px;
+  padding: 2rem;
   text-align: center;
   animation: float 3s ease-in-out infinite;
-  min-width: 450px;
+  width: 100%;
+  max-width: 500px;
 }
 
 .hero-logo-img {
-  width: 525px;
-  height: 280px;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
   object-fit: contain;
   margin-bottom: 1.5rem;
   border-radius: 15px;
-  background: #000;
   mix-blend-mode: multiply;
   filter: brightness(1.1);
 }
@@ -128,17 +114,13 @@
 }
 
 @keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-20px);
-  }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
 }
 
 @media (max-width: 968px) {
   .hero {
-    padding: 1rem 1.5rem 3rem;
+    padding: 5rem 1.5rem 3rem;
   }
 
   .hero-container {
@@ -160,13 +142,13 @@
   }
 
   .hero-logo-container {
-    padding: 3rem;
-    min-width: auto;
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 1.5rem;
   }
 
   .hero-logo-img {
-    width: 250px;
-    height: 250px;
+    max-width: 280px;
   }
 
   .hero-logo-text {
@@ -176,16 +158,11 @@
 
 @media (max-width: 480px) {
   .hero {
-    padding: 1rem 1rem 2rem;
+    padding: 5rem 1rem 2rem;
   }
 
   .hero-title {
     font-size: 1.8rem;
-  }
-
-  .hero-badge {
-    font-size: 0.8rem;
-    padding: 0.4rem 0.8rem;
   }
 
   .hero-description {
@@ -200,12 +177,12 @@
   }
 
   .hero-logo-container {
-    padding: 2rem;
+    max-width: 280px;
+    padding: 1.2rem;
   }
 
   .hero-logo-img {
-    width: 180px;
-    height: 180px;
+    max-width: 200px;
   }
 
   .hero-logo-text {
